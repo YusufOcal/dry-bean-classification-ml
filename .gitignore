@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# Raw archive & unused format
+data/dry_bean_dataset.zip
+data/DryBeanDataset/Dry_Bean_Dataset.arff
+
+# Personal deliverables, templates, and study notes (excluded from public repo)
+*.docx
+*.pptx
+*.pdf
+templates/
+scripts/
+docs/proje_calisma_rehberi.md
+

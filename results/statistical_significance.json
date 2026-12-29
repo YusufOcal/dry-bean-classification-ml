@@ -1,0 +1,73 @@
+{
+  "mcnemar_tuned_svm_vs_tuned_rf": {
+    "a_only_correct_n10": 42,
+    "b_only_correct_n01": 28,
+    "discordant_total": 70,
+    "p_value_exact": 0.11960933562988493,
+    "significant_at_0_05": false
+  },
+  "mcnemar_tuned_svm_vs_default_svm": {
+    "a_only_correct_n10": 22,
+    "b_only_correct_n01": 16,
+    "discordant_total": 38,
+    "p_value_exact": 0.417692190836533,
+    "significant_at_0_05": false
+  },
+  "mcnemar_tuned_rf_vs_default_rf": {
+    "a_only_correct_n10": 10,
+    "b_only_correct_n01": 13,
+    "discordant_total": 23,
+    "p_value_exact": 0.6776394844055176,
+    "significant_at_0_05": false
+  },
+  "mcnemar_tuned_svm_vs_tuned_hgb": {
+    "a_only_correct_n10": 30,
+    "b_only_correct_n01": 25,
+    "discordant_total": 55,
+    "p_value_exact": 0.5900533317766354,
+    "significant_at_0_05": false
+  },
+  "mcnemar_tuned_svm_vs_tuned_knn": {
+    "a_only_correct_n10": 45,
+    "b_only_correct_n01": 33,
+    "discordant_total": 78,
+    "p_value_exact": 0.21268281985080573,
+    "significant_at_0_05": false
+  },
+  "cv10_accuracy_svm_vs_rf": {
+    "mean_diff_a_minus_b": 0.006867120517586289,
+    "paired_t_stat": 4.11413045208403,
+    "paired_t_pvalue": 0.0026207991122775827,
+    "wilcoxon_stat": 3.0,
+    "wilcoxon_pvalue": 0.009765625,
+    "significant_t_0_05": true,
+    "significant_w_0_05": true
+  },
+  "cv10_f1_macro_svm_vs_rf": {
+    "mean_diff_a_minus_b": 0.007164736368321001,
+    "paired_t_stat": 4.389045483791725,
+    "paired_t_pvalue": 0.0017479761209419071,
+    "wilcoxon_stat": 2.0,
+    "wilcoxon_pvalue": 0.005859375,
+    "significant_t_0_05": true,
+    "significant_w_0_05": true
+  },
+  "cv10_f1_macro_svm_vs_hgb": {
+    "mean_diff_a_minus_b": 0.0038958651154331727,
+    "paired_t_stat": 3.8162686217988195,
+    "paired_t_pvalue": 0.004113381964804354,
+    "wilcoxon_stat": 3.0,
+    "wilcoxon_pvalue": 0.009765625,
+    "significant_t_0_05": true,
+    "significant_w_0_05": true
+  },
+  "cv10_f1_macro_svm_vs_knn": {
+    "mean_diff_a_minus_b": 0.004125041881710434,
+    "paired_t_stat": 3.6756362611069586,
+    "paired_t_pvalue": 0.0051099466769414514,
+    "wilcoxon_stat": 3.0,
+    "wilcoxon_pvalue": 0.009765625,
+    "significant_t_0_05": true,
+    "significant_w_0_05": true
+  }
+}

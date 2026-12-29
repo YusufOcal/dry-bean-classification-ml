@@ -1,0 +1,45 @@
+{
+  "raw_samples": 13611,
+  "clean_samples": 13543,
+  "num_features": 16,
+  "num_classes": 7,
+  "classes": [
+    "BARBUNYA",
+    "BOMBAY",
+    "CALI",
+    "DERMASON",
+    "HOROZ",
+    "SEKER",
+    "SIRA"
+  ],
+  "missing_values": 0,
+  "exact_duplicates_removed": 68,
+  "feature_only_duplicates": 68,
+  "conflicting_duplicate_labels": 0,
+  "duplicates_by_class": {
+    "HOROZ": 68
+  },
+  "raw_class_counts": {
+    "DERMASON": 3546,
+    "SIRA": 2636,
+    "SEKER": 2027,
+    "HOROZ": 1928,
+    "CALI": 1630,
+    "BARBUNYA": 1322,
+    "BOMBAY": 522
+  },
+  "clean_class_counts": {
+    "DERMASON": 3546,
+    "SIRA": 2636,
+    "SEKER": 2027,
+    "HOROZ": 1860,
+    "CALI": 1630,
+    "BARBUNYA": 1322,
+    "BOMBAY": 522
+  },
+  "imbalance_ratio_max_to_min": 6.793,
+  "train_samples": 10834,
+  "test_samples": 2709,
+  "test_size_ratio": 0.2,
+  "random_state": 42
+}
